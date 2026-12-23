@@ -15,7 +15,7 @@ Results are predictions of a machine-learned potential, not DFT or experiment. U
 - Reaction barriers and rates. A downhill step may still be slow.
 - Solvent, electric potential and applied field.
 - Free energies for steps built in the Step Editor.
-- An accuracy ranking of the models.
+- Model accuracy for anything other than O and OH on rutile oxides. See [Benchmark](benchmark.md) for those.
 
 ## Limits on the public site
 

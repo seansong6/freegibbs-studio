@@ -13,6 +13,7 @@ FreeGibbs Studio takes a bulk crystal, cuts a surface, places molecules on it, a
 | [Workbench](docs/workbench.md) | Calculations, structures, settings, results and downloads |
 | [Step Editor](docs/step-editor.md) | Building a reaction by hand |
 | [Reaction Web](docs/reaction-web.md) | Full pathways and microkinetic export |
+| [Benchmark](docs/benchmark.md) | Which model to use, and how it was tested |
 | [Research Assistant](docs/research-assistant.md) | What it can look up, and how to check it |
 | [Methods and definitions](docs/methods.md) | How every number is calculated |
 | [Accuracy and limits](docs/accuracy-and-limits.md) | What to trust, and what the public site allows |
