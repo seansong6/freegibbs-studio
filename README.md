@@ -6,7 +6,7 @@ Gibbs free energies for catalysis, free to calculate.
 
 FreeGibbs Studio takes a bulk crystal, cuts a surface, places molecules on it, and reports adsorption energies, oxygen-vacancy formation energies, vibrations and Gibbs free energies. The energies come from machine-learned interatomic potentials instead of DFT, so a typical calculation takes minutes.
 
-![The Reaction Web page, showing a reaction pathway and its free energy diagram](docs/images/reaction-web.jpg)
+![The Workbench, set up to calculate how strongly hydrogen binds to a titanium dioxide surface](docs/images/workbench.jpg)
 
 Built at the Sustainable Materials Lab, UBC. [Sean Song](https://seansong6.github.io) leads the team of six. This repository holds the documentation, and the app's code is in the lab's private repository.
 
