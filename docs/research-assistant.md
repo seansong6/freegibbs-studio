@@ -11,7 +11,8 @@ Questions in plain words, answered from sources.
 | Measured formation enthalpies | 1,723 bulk compounds |
 | Measured catalysis (NOMAD) | Conversion and selectivity, mostly CO hydrogenation on rhodium |
 | Materials Project | Calculated stability of bulk crystals |
-| Published papers | Titles and abstracts on Europe PMC and arXiv, not full papers |
+| Catalysis-Hub | Published DFT reaction energies and barriers, mostly on metals |
+| Published papers | Abstracts from OpenAlex, Europe PMC and arXiv; open-access papers are also read in full, tables included |
 | Your runs | Only those of the person asking |
 
 ## Checking an answer
@@ -20,7 +21,7 @@ Marks such as [1] point to the sources listed under the answer. Open the list to
 
 ## What it cannot do
 
-It does not start calculations, read full papers, or rank the models by accuracy. No accuracy benchmark exists yet.
+It does not start calculations, read papers that are not open access beyond their abstract, or rank the models by accuracy. No accuracy benchmark exists yet.
 
 ## Privacy and limits
 

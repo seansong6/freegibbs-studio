@@ -31,4 +31,8 @@ Results are predictions of a machine-learned potential, not DFT or experiment. U
 
 ## Saved runs
 
-Runs are private to you, or to this browser for a guest, unless shared by link. The site clears all runs when it restarts, so download anything worth keeping.
+Runs are private to you, or to this browser for a guest, unless shared by link.
+
+The site clears its runs when it restarts. Finished runs are also saved in your browser, with the steps built from them, and open again from **My Runs**. Clearing your browser data deletes them. **Download** in My Runs gives one file to back up, move to another computer or share; **Open a file** loads it.
+
+A restored run keeps its results and its first and last structures, not the frames between them. It is labelled as restored, because its numbers come from the file and are not recalculated.

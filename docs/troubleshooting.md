@@ -2,7 +2,7 @@
 
 ## A run is missing
 
-The public site clears its runs when it restarts. A guest's runs also belong to one browser: clearing cookies or changing browser loses access to them.
+Finished runs are saved in the browser that made them, so they stay in **My Runs** after the site restarts. A run still going at a restart is lost. Another browser, or this one after its data is cleared, needs the file from **Download**.
 
 ## The slab is too large
 

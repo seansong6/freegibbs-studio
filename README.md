@@ -27,7 +27,7 @@ FreeGibbs Studio takes a bulk crystal, cuts a surface, places molecules on it, a
 | Step Editor | Build a reaction one relaxed state at a time |
 | Reaction Web | Run a full pathway and draw its free energy diagram |
 | Research Assistant | Ask about reference data, your runs, published papers and this documentation |
-| My Runs | Reopen and download calculations |
+| My Runs | Reopen, rename, download and share calculations |
 
 ## Quick start
 
