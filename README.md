@@ -8,7 +8,7 @@ FreeGibbs Studio takes a bulk crystal, cuts a surface, places molecules on it, a
 
 ![The Workbench, set up to calculate how strongly hydrogen binds to a titanium dioxide surface](docs/images/workbench.jpg)
 
-Built at the Sustainable Materials Lab, UBC. [Sean Song](https://seansong6.github.io) leads the team of six. This repository holds the documentation, and the app's code is in the lab's private repository.
+Built at the Sustainable Materials Lab, UBC. [Sean Song](https://seansong6.github.io) leads the team of six. This repository holds the documentation. The app's code is in the Sustainable Materials Lab (SMAL) repository, which is private. An earlier version of the calculation code is public in [oxideflow](https://github.com/seansong6/oxideflow).
 
 ## Documentation
 
